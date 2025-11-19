@@ -1,0 +1,795 @@
+/*
+Free to use CSS template by Katie (#106445).
+This code may be altered, edited, or re-uploaded. 
+This template may be used to create paid codes (pre-mades and commissions).
+Please do NOT remove this credit, unless your coding becomes unrecognizable from this one! 
+*/
+
+
+/* FONT (From Google Fonts) */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand+Pre:wght@400..700&family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap');
+
+
+/* BACKGROUND */
+
+
+body {
+	background: url('https://i.pinimg.com/736x/36/2c/03/362c03ff2f5322cf452bfe3fe776e179.jpg') center center fixed;
+   
+	background-size: cover;
+	font-family: 'Edu VIC WA NT Hand';
+    font-size: 14px;
+	color: #fff
+    
+}
+
+
+/* MAIN PANEL */
+
+
+/* RIGHT SIDE */
+.container.main {
+background: rgba(10, 108, 124, .4);
+    font-size: 15px;
+	border: 2px inset #0ebfd3;
+	box-shadow: 3px 5px 10px #b6e1ef;
+	border-radius: 10px
+}
+
+
+/* LEFT SIDE */
+.col-md-9 {
+	background: none;
+        border-right: none
+}
+
+
+/* TOPBAR ("Welcome back, ___") */
+
+
+.topbar {
+	background: rgba(10, 108, 124, .4);
+    box-shadow: 6px 1px 15px #b6e1ef!important;
+	border: 2px inset #0ebfd3;
+	border-top: none;
+	color: #f7f8f8;
+	border-radius: 10px;
+}
+
+
+/* NAVBAR (Den/Crossroads/Etc.) */
+
+
+.navbar {
+	background: rgba(255, 255, 255, .4);
+    
+	border-bottom: none;
+     
+	color: #000000;
+	border-radius: 10px
+   
+}
+
+
+/* NAVBAR BUTTON TEXT COLOR */
+
+
+.navbar li a {
+    text-shadow: 4px 1.5px 5px #0000007a;
+	color: #fff !important
+       
+}
+
+
+/* NAVBAR BUTTON HOVER */
+
+
+.navbar li a:hover {
+	background: rgba(1, 1, 1, 0) !important;
+	border-bottom: none;
+   
+	color: #b4f4ff !important;
+   border-radius: 10px;
+	text-shadow: 4px 1.5px 5px #50b0aa;
+}
+
+
+/* BREADCRUMB (Home / Den) */
+
+
+.breadcrumb {
+	background: rgba(161, 227, 223, .5) !important;
+     box-shadow: 4px 2px 10px #b6e1ef!important;
+        border: none;
+	border-radius: 10px
+}
+
+
+/* BREADCRUMB TEXT */
+
+
+.breadcrumb .active {
+	color: #000000
+}
+
+
+/* CSS CREDIT */
+
+
+.breadcrumb::after {
+        content: "CSS(#230272) | Template(#106445)";
+        color: #000000;
+        position: absolute;
+        right: 13%; /* (This may need adjusting) */
+        z-index: 100
+    }
+
+
+@media only screen and (max-width: 1199px) and (min-width: 992px)  {
+        .breadcrumb::after {
+            right: 20%
+        }
+    }
+
+
+    @media only screen and (max-width: 991px) and (min-width: 768px)  {
+        .breadcrumb::after {
+            right: 20%
+        }
+    }
+
+
+    @media only screen and (max-width: 767px) {
+        .breadcrumb::after {
+            right: 22%
+        }
+    }
+
+
+/* BOOKMARK BUTTON */
+
+
+input.floatright, input.floatright:hover {
+	background: rgba(254, 254, 254, .5) !important;
+        border: none !important;
+	border-radius: 10px!important;
+    
+	color: #138986 !important;    
+}
+
+
+/* SWITCH ACCOUNT BUTTON */
+
+
+button.button, button.button:hover {
+	background: rgba(1, 1, 1, 0.5);
+        border: none !important;
+	border-radius: 10px;
+        text-shadow: none !important;
+     box-shadow: 3px 5px 10px #fdfeff40;
+	color: #d2fff9 !important
+}
+
+
+/* ALERTS (ie. "Your lionesses have returned from hunting!") */
+
+
+.alert,
+.alert-warning,
+.alert-danger {
+	background: #ffffff7a !important;
+	border: none;
+	color: #063356;
+     box-shadow: 3px 5px 10px #feffff80;
+	border-radius: 10px !important
+       
+}
+
+
+/* BIGGEST HEADER ("___"'s DEN) */
+
+
+h1 {
+	color: #e0fbff;
+    text-shadow: 4px 1.5px 5px #26615d;
+	font-size: 90px;
+	text-align: center;
+        font-family: 'Edu VIC WA NT Hand';
+}
+
+
+
+
+/* MEDIUM HEADER */
+
+
+h2 {
+	color: #000000;
+	font-size: 24px;
+	text-align: center
+}
+
+
+
+
+/* SMALL HEADER */
+
+
+h3 {
+	color: #96eaf5 !important;
+	font-size: 20px !important
+}
+
+
+/* RIGHT SIDE PANEL HEADER */
+
+
+.sidebar h3 {
+	color: #b9efee !important;
+        font-size: 26px !important;
+        font-family: 'Edu VIC WA NT Hand';
+}
+
+
+/* RIGHT SIDE PANELS */
+.panel {
+	background: rgba(251, 251, 251, .5) !important;
+	 box-shadow: 3px 5px 10px #f8fafa85!important;
+	border: none !important;
+	color: #000000 !important;
+	border-radius: 10px;
+   
+}
+
+
+/* ENERGY BAR BACKGROUND */
+.progress {
+	background: rgba(11, 154, 158, .5);
+	color: #fff !important;
+	border-radius: 10px !important
+}
+
+
+/* ENERGY BAR COLOR */
+.progress-bar {
+	background: rgba(140, 220, 234, .5);
+	color: #000000 !important;
+	border-radius: 10px !important
+}
+
+
+/* ENERGY BAR TEXT */
+.progress div {
+	color: #070000 !important
+}
+
+
+/* CHAT */
+
+
+.s-chat-message:nth-child(even) /* Even Numbered Messages */ {
+	background: linear-gradient(
+		to bottom,
+		rgba(116, 166, 207, 0.5),
+		rgba(132, 231, 233, 0.5)
+	) !important;
+        color: #070000 !important;
+	border: 0px !important
+}
+
+
+.s-chat-message:nth-child(odd) /* Odd Numbered Messages */ {
+	background: linear-gradient(
+		to bottom,
+			rgba(132, 231, 233, 0.5),
+	rgba(116, 166, 207, 0.5)
+	) !important;
+	color: #000 !important;
+	border: none !important;
+}
+
+
+
+
+.s-chat-message__pinned /* Pinned Message */ {
+	background: rgba(255, 255, 255, .5) !important;
+        color: #9eede9 !important;
+	border: none !important
+}
+
+
+.s-chat-message_timestamp /* Timestamps */ {
+	color: #000 !important;
+}
+
+
+div#chatMessageContainer {
+	border: none !important;
+}
+
+
+button#label_currentChannel /* Channel Button ie. Main, Sales */ {
+	background: rgba(150, 232, 228, .5) !important;
+        color: #fcfbfb !important;
+	border: none !important
+}
+
+
+/* LION INFO TABLE (Level, Stats, Territory Count, Etc.) */
+
+
+
+
+/* PANEL BACKGROUND COLOR */
+
+
+.table {
+	background: rgba(18, 131, 135, .38);
+     box-shadow: 3px 5px 10px #b6e1ef45!important;
+	border: none !important;
+	border-collapse: separate;
+	border-radius: 10px
+}
+
+
+
+
+/* HEADERS COLOR (King Name + Title, "There are _ lions with mutations in _'s pride.") */
+
+
+.top,
+.bottom,
+th {
+	background: #62a6af85 !important;
+	color: #000000 !important;
+	border-radius: 10px
+}
+
+
+td.bottom a {
+        text-decoration: none !important
+}
+
+
+/* Color behind "Level, Stats, Branch, Territory" etc. */
+
+
+.inner-table .left {
+	background: rgba(190, 254, 255, .32) !important;
+        color: #fff;
+	border-radius: 10px!important;
+}
+
+
+
+
+/* Color behind the number of all of the things above */
+
+
+.inner-table .right {
+	background: none;
+	border-radius: 10px !important
+}
+
+
+td.right {
+	border-radius: 10px !important
+}
+
+
+/* IGNORE */
+.right_odd {
+	background: none !important
+}
+
+
+/* Affects the color behind "_ Unsorted", "_ Pregnant Lionesses", "View Pride Overview", and cave/mound names */
+
+
+.cave-grid,
+.mound-grid {
+	background: rgba(190, 249, 255, .5);
+     box-shadow: 5px 2px 20px #b6e1ef!important;
+	border: none !important;
+	border-radius: 10px !important
+}
+
+
+/* FEED ALL, PLAY ALL */
+
+
+.feature {
+	background: rgba(166, 247, 241, .5) !important;
+	color: #fff !important;
+	border: 1px solid #3180b9 !important;
+	border-radius: 10px !important;
+}
+
+
+/* "King Dynasty, Pride Dynasty, Achievements, Showcase" Panels */
+
+
+.feature,
+div.left {
+	background: rgba(1, 1, 1, 0.5);
+     box-shadow: 3px 5px 10px rgba(10, 108, 124, .4)!important;
+	border: none;
+	border-radius: 10px !important
+}
+
+
+/* Block of color behind "Territory Description, Player Name, Avatar URL" etc. */
+
+
+.table .left {
+	background: rgba(1, 1, 1, 0.5);
+        border-radius: 0px
+}
+
+
+/* Color behind the content of the elements listed above */
+
+
+input,
+select,
+textarea {
+	background: rgba(255, 255, 255, .5) !important;
+	border: none !important;
+	border-radius: 10px !important;
+	color: #000000 !important;
+	 box-shadow: 5px 5px 10px #b6e1ef7d!important;
+	text-shadow: none !important
+}
+
+
+/* ACCOUNT OPTIONS PANELS  (Friend Requests Toggles, etc.) */
+
+
+.item-header {
+	background: rgba(143, 236, 249, .5) !important;
+	color: #000  !important;
+	border-radius: 10px !important;
+}
+
+
+.item {
+	background: rgba(76, 173, 201, .5) !important;
+	border: none !important;
+	border-radius: 10px !important
+}
+
+
+/* ACCOUNT OPTIONS ON/OFF TOGGLE SWITCH */
+
+
+div.slider.round /* Background */ {
+	background: #95d5e7 !important
+}
+
+
+div.slider.round::before /* Circle Part */ {
+	background: #000 !important
+}
+
+
+/* Copyright, Terms of Service, CoC, etc. */
+
+
+div.container.footer.center.white.visible-lg.visible-md.visible-sm, div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
+        color: #fff !important;
+        text-shadow: none !important
+}
+
+
+/* LINK COLOR */
+
+
+a:link,
+a:visited {
+	color: #ffffff !important
+}
+
+
+/* LINK HOVER COLOR */
+
+
+a:hover {
+	color: #ffffff !important
+}
+
+
+
+
+/* BOX CONTAINER */
+
+
+.boxcontainer {
+	background: none;
+	height: auto;
+	padding: 0px;
+	justify-content: center;
+	display: flex
+}
+
+
+/* BOXES */
+
+
+.smallbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 150px;
+	width: 28.4%;
+	overflow: auto
+}
+
+
+.mediumbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 150px;
+	width: 43.8%;
+	overflow: auto
+}
+
+
+.largebox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 150px;
+	width: 90%;
+	overflow: auto
+}
+
+
+/* HOVER BOXES */
+
+
+.smallhoverbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 50px;
+	width: 28.4%;
+	overflow: auto;
+        transition: 3s
+}
+
+
+.smallhoverbox:hover {
+	height: 150px;
+	width: 28.4%;
+}
+
+
+.mediumhoverbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 50px;
+	width: 43.8%;
+	overflow: auto;
+        transition: 3s
+}
+
+
+.mediumhoverbox:hover {
+	height: 150px;
+	width: 43.8%;
+}
+
+
+.largehoverbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 150px;
+	width: 90%;
+	overflow: auto;
+        transition: 3s
+}
+
+
+.largehoverbox:hover {
+	height: 150px;
+	width: 90%;
+}
+
+
+/* SCROLL BAR */
+
+
+/* WIDTH */
+
+
+::-webkit-scrollbar {
+	width: 10px
+}
+
+
+
+
+/* BACKGROUND */
+
+
+::-webkit-scrollbar-track {
+	background: #ffffff
+}
+
+
+
+
+/* "THUMB" */
+
+
+::-webkit-scrollbar-thumb {
+	background: #000000;
+	border-radius: 0px
+}
+
+
+
+
+/* LION AND USER AVATAR OPACITY */
+
+
+div#lion_image {
+	opacity: 1
+}
+
+
+table#player img {
+	opacity: 1
+}
+
+
+
+
+/* CIRCULAR LION AND USER AVATAR */
+
+
+div#lion_image {
+	border-radius: 50% !important;
+	overflow: hidden;
+	margin-top: 15px; /* May need adjusting */
+	margin-left: 12px /* May need adjusting */
+}
+
+
+table#player img {
+	border-radius: 50% !important;
+	overflow: hidden
+}
+
+
+
+
+/* LIODEN LOGO REPLACER */
+
+
+div.container.main > div:nth-child(1) > nav > div.navbar-header > a > img {
+    content: url('https://iili.io/F3Je5ox.png" alt="F3Je5ox.png'); 
+    width: 150px; 
+    height:125px;  
+    position: relative; 
+    top: -20px;  
+   
+}
+
+
+/* CAVE / MOUND IMAGES */
+
+
+div.cave-grid>img /* Pregnant Lionesses */ {
+	content: url('https://i.pinimg.com/736x/9a/bc/94/9abc94280e3525cdcb4b9b1a05c6dbe1.jpg') !important;
+	width: 300px !important;
+	height: 220px !important;
+}
+
+
+
+a[href$="458538"]>div.cave-grid>img {
+	content: url('https://i.pinimg.com/originals/fe/b1/e7/feb1e76e95a92b1d7b47bd7f600bf615.gif') !important
+}
+a[href$="445844"]>div.cave-grid>img {
+	content: url('https://i.pinimg.com/originals/0c/b8/78/0cb8780082d2e46710a73f06c51285bb.gif') !important
+}
+a[href$="451386"]>div.cave-grid>img {
+	content: url('https://i.pinimg.com/originals/d5/0d/df/d50ddfeddd09377c9f7c0576d245de65.gif') !important
+}
+
+
+a[href$="lionoverview.php?id=502582"]>div.cave-grid>img /* Pride Overview */ {
+	content: url('https://i.pinimg.com/736x/69/09/81/690981ae55453eea4cdb03bd6692e96a.jpg') !important
+}
+
+
+a[href$="unsorted.php?id=502582"]>div.cave-grid>img /* Unsorted */ {
+	content: url('https://i.pinimg.com/736x/14/d1/5e/14d15e59989e384e12cfe42f7b763e7d.jpg') !important
+}
+
+
+div.mound-grid>img {
+    background: url('https://i.pinimg.com/originals/45/8f/b9/458fb9e2cd38f628ce1ecaba3c9a6ad0.gif');background-size: cover;width: 100%;height: 10%;padding-top: 60%;padding-right: 100%;max-height: 150px;border-radius: 10px !important;
+
+
+
+/* MAKES BOXES/DESCRIPTION SHOW ON MOBILE */
+
+
+@media only screen and (max-width: 767px) {
+        .container.main .hidden-xs {
+            display: block !important;
+        }
+}
+
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+	display: block !important;
+}
+
+
+@media only screen and (min-width: 1200px) {
+		div.quote {
+			width: 790px;
+		}
+	}
+}
+/* SILVER BEETLE */
+img[src$="silver.png"] {
+    content:url('https://iili.io/F3lgbcB.png')!important;
+    width:25px!important;
+ 
+}
+/* GOLD BEETLE */
+img[src$="gold.png"] {
+    content:url('https://iili.io/F3lr1Du.md.png')!important;
+    width:45px!important;
+}
+
+.image1 {
+    position: fixed;
+    bottom: 0;
+    left: 85.5%; 
+    width: 520px;
+    height: 402px;
+    background-image: url('https://iili.io/F30zQp4.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    z-index: 10000;
+    filter: drop-shadow(5px 5px 12px rgba(0,0,0,0.5));
+    transform: translateX(-40%);
+    transform: translateX(-50%) scaleX(1);
+}
+
+
